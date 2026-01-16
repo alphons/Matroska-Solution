@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11408.102
+MinimumVisualStudioVersion = 15.0.26124.0
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MediaContainers.Matroska", "MediaContainers.Matroska\MediaContainers.Matroska.csproj", "{61F51DE1-FE73-A298-B429-BF5B3D211546}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xtremegaida.DataStructures", "Xtremegaida.DataStructures\Xtremegaida.DataStructures.csproj", "{1C9B14BC-4BB4-25CE-DAEF-E4B6B336FEA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MatroskaDemuxer", "MatroskaDemuxer\MatroskaDemuxer.csproj", "{5538F9BB-BA24-9620-6EF8-CAE335EE3AB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Matroska", "Matroska\Matroska.csproj", "{4A92ABA7-E734-80F9-0FFD-91C6E3A6BE20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61F51DE1-FE73-A298-B429-BF5B3D211546}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61F51DE1-FE73-A298-B429-BF5B3D211546}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61F51DE1-FE73-A298-B429-BF5B3D211546}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61F51DE1-FE73-A298-B429-BF5B3D211546}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C9B14BC-4BB4-25CE-DAEF-E4B6B336FEA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C9B14BC-4BB4-25CE-DAEF-E4B6B336FEA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C9B14BC-4BB4-25CE-DAEF-E4B6B336FEA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C9B14BC-4BB4-25CE-DAEF-E4B6B336FEA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5538F9BB-BA24-9620-6EF8-CAE335EE3AB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5538F9BB-BA24-9620-6EF8-CAE335EE3AB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5538F9BB-BA24-9620-6EF8-CAE335EE3AB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5538F9BB-BA24-9620-6EF8-CAE335EE3AB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A92ABA7-E734-80F9-0FFD-91C6E3A6BE20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A92ABA7-E734-80F9-0FFD-91C6E3A6BE20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A92ABA7-E734-80F9-0FFD-91C6E3A6BE20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A92ABA7-E734-80F9-0FFD-91C6E3A6BE20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64034C54-9707-4662-BDA6-B14E1539311F}
+	EndGlobalSection
+EndGlobal

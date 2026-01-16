@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFrameworks>net10.0</TargetFrameworks>
+		<Description>An Ebml based serializer to deserialize a Matroska file (.mkv or .webm)</Description>
+		<Nullable>enable</Nullable>
+		<WarningsAsErrors>nullable</WarningsAsErrors>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="Span.ReaderWriter" Version="0.1.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="MatroskaSpecification.tt">
+			<LastGenOutput>MatroskaSpecification.cs</LastGenOutput>
+			<Generator>TextTemplatingFileGenerator</Generator>
+		</None>
+		<None Update="Models\MatroskaModels.tt">
+			<Generator>TextTemplatingFileGenerator</Generator>
+			<LastGenOutput>MatroskaModels.cs</LastGenOutput>
+		</None>
+		<Compile Update="MatroskaSpecification.cs">
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+			<DependentUpon>MatroskaSpecification.tt</DependentUpon>
+		</Compile>
+		<Compile Update="Models\MatroskaModels.cs">
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+			<DependentUpon>MatroskaModels.tt</DependentUpon>
+		</Compile>
+	</ItemGroup>
+
+</Project>
